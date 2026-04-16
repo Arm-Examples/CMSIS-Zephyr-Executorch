@@ -1,0 +1,12 @@
+mps4_board.telnetterminal0.start_telnet=0             # Disable Telnet output
+mps4_board.telnetterminal1.start_telnet=0
+mps4_board.telnetterminal2.start_telnet=0
+mps4_board.telnetterminal5.start_telnet=0
+mps4_board.telnetterminal0.quiet=0                    # Allow output on stdout/stderr
+mps4_board.telnetterminal1.quiet=0
+mps4_board.telnetterminal2.quiet=0
+mps4_board.telnetterminal5.quiet=0
+mps4_board.uart0.out_file=-                           # UART0 to stdout
+mps4_board.uart0.unbuffered_output=1
+mps4_board.uart0.shutdown_on_eot=1
+mps4_board.subsystem.ethosu.num_macs=256

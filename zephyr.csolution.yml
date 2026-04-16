@@ -5,6 +5,7 @@ solution:
   # List the packs that define the device and/or board.
   packs:
     - pack: ARM::V2M_MPS3_SSE_300_BSP@1.5.0
+    - pack: ARM::SSE_320_BSP@1.1.0
 
   # List different hardware targets that are used to deploy the solution.
   target-types:
@@ -17,9 +18,25 @@ solution:
         - set:
           images:
             - project-context: executorch-example.Debug
+            - project-context: executorch-yolov8n.Debug
+            - project-context: executorch-yolo26n.Debug
           debugger:
             name: Arm-FVP
             model: FVP_Corstone_SSE-300_Ethos-U55
+    - type: AVH-SSE-320
+      board: SSE-320
+      device: SSE-320-FVP
+      variables:
+        - west-board: mps4/corstone320/fvp
+      target-set:
+        - set:
+          images:
+            - project-context: executorch-example.Debug
+            - project-context: executorch-yolov8n.Debug
+            - project-context: executorch-yolo26n.Debug
+          debugger:
+            name: Arm-FVP
+            model: FVP_Corstone_SSE-320
 
   # List of different build configurations.
   build-types:
@@ -38,6 +55,10 @@ solution:
   projects:
     - west:
         app-path: ./executorch-example
+    - west:
+        app-path: ./executorch-yolov8n
+    - west:
+        app-path: ./executorch-yolo26n
 
   compiler: GCC
   created-for: CMSIS-Toolbox@2.12.0

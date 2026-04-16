@@ -1,0 +1,16 @@
+/* Copyright 2025 Arm Limited and/or its affiliates.
+ *
+ * SPDX-License-Identifier: Apache-2.0
+ */
+
+/* Ensure ExecuTorch scratch buffers live in shared SRAM that the Ethos-U
+ * DMA can access. Default DTS maps zephyr,sram to DTCM, which the NPU
+ * cannot reach. Override to ISRAM (0x3100_0000) instead.
+ */
+/ {
+	chosen {
+		zephyr,sram = &ddr4;
+		zephyr,console = &uart0;
+		zephyr,shell-uart = &uart0;
+	};
+};
