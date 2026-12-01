@@ -1,4 +1,8 @@
+![No Maintenance Intended](https://img.shields.io/badge/maintenance%20status-deprecated-red)
 # ExecuTorch on Zephyr with CMSIS-Executorch docker integration
+
+**!!! This repository is deprecated and archived - Please use the [ExecuTorch-template](https://github.com/Arm-Examples/ExecuTorch-template) instead !!!**
+
 This example demonstrates running [ExecuTorch](https://pytorch.org/executorch/) inference on Arm Cortex-M with Ethos-U NPU acceleration using Zephyr RTOS, built and managed through the CMSIS Toolbox.
 
 ## Overview
